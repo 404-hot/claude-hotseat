@@ -1,0 +1,16 @@
+# Normalize line endings
+* text=auto
+
+# PowerShell files — keep CRLF on Windows
+*.ps1 text eol=crlf
+*.psm1 text eol=crlf
+*.psd1 text eol=crlf
+*.bat text eol=crlf
+
+# JSON and YAML — LF
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Markdown
+*.md text eol=lf

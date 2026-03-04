@@ -1,0 +1,20 @@
+# Member config directories — contain auth tokens and API keys, NEVER commit
+/.claude-hotseat/
+/.claude-*/
+
+# Covers all member dirs and test dirs
+# Actual dirs live in $HOME, not in the repo — this is defensive in case
+# someone clones the repo to their home directory
+
+# Test and temp dirs
+/.claude-test/
+/.claude-temp/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,46 @@
+[gitleaks]
+title = "claude-hotseat secrets scanner"
+
+[[rules]]
+id = "claude-json-content"
+description = "Possible .claude.json content with API keys"
+regex = '''(oauthAccount|mcpServers|accountUuid|organizationUuid)'''
+tags = ["claude", "config"]
+
+[[rules]]
+id = "api-key-generic"
+description = "Generic API key pattern"
+regex = '''(?i)(api[_-]?key|api[_-]?secret|access[_-]?token|bearer)['":\s=]+[A-Za-z0-9+/]{20,}'''
+tags = ["key", "secret"]
+
+[[rules]]
+id = "bearer-token"
+description = "Bearer token"
+regex = '''Bearer\s+[A-Za-z0-9\-._~+/]+=*'''
+tags = ["token"]
+
+[[rules]]
+id = "github-pat"
+description = "GitHub Personal Access Token"
+regex = '''ghp_[A-Za-z0-9]{36}'''
+tags = ["github", "token"]
+
+[[rules]]
+id = "github-fine-grained"
+description = "GitHub Fine-grained PAT"
+regex = '''github_pat_[A-Za-z0-9_]{82}'''
+tags = ["github", "token"]
+
+[allowlist]
+description = "Allow placeholder values in template files"
+regexes = [
+  '''{{[A-Z_]+}}''',
+  '''PLACEHOLDER''',
+  '''YOUR_API_KEY''',
+  '''example-server''',
+]
+paths = [
+  '''templates/.*\.json''',
+  '''docs/.*\.md''',
+  '''README\.md''',
+]

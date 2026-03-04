@@ -1,0 +1,10 @@
+{
+    "guid": "{{GUID}}",
+    "name": "Claude \u2014 Hotseat",
+    "commandline": "pwsh.exe -NoExit -Command \"$env:CLAUDE_CONFIG_DIR = '{{MEMBER_DIR_PATH}}'; $env:CLAUDE_ACCOUNT_TYPE = 'hotseat'; Write-Host '[claude-hotseat] COMPANY HOTSEAT ACCOUNT' -ForegroundColor Magenta\"",
+    "startingDirectory": "%USERPROFILE%",
+    "colorScheme": "Tango Dark",
+    "tabTitle": "Claude (Hotseat)",
+    "suppressApplicationTitle": true,
+    "hidden": false
+}

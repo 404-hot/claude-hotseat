@@ -1,0 +1,17 @@
+{
+  "_note": "DOCUMENTATION ONLY — this file is not used by setup. It illustrates the .claude.json schema. Never commit real values.",
+  "oauthAccount": {
+    "accountUuid": "{{ACCOUNT_UUID}}",
+    "emailAddress": "{{EMAIL}}",
+    "organizationUuid": "{{ORG_UUID}}"
+  },
+  "mcpServers": {
+    "example-server": {
+      "command": "node",
+      "args": ["{{PATH_TO_SERVER}}"],
+      "env": {
+        "API_KEY": "{{YOUR_API_KEY}}"
+      }
+    }
+  }
+}
